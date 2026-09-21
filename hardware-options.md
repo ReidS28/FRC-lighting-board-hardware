@@ -65,3 +65,7 @@
     - USB Nano B
     - USB Micro B
     - **USB C**
+
+### Required Componets
+- 12V to 5V converter (for lights)
+- bunch of other power stuff
