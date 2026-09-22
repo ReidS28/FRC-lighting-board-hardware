@@ -33,7 +33,7 @@
     - **I2C**
         - 2 ports
         - Easy to code
-        - Molex SL 171971-0004
+        - [Molex SL 171971-0004](https://www.molex.com/en-us/products/part-detail/1719710004)
             - Snap Fit
             - Includes 3.3V and GND
             - Electrical team recomendation
@@ -47,7 +47,7 @@
     - **I2C**
         - Easy to code
         - Supports daisychaining
-        - **Molex SL 171971-0004**
+        - [**Molex SL 171971-0004**](https://www.molex.com/en-us/products/part-detail/1719710004)
             - Snap Fit
             - Includes 3.3V and GND
             - Electrical team recomendation
@@ -67,5 +67,10 @@
     - **USB C**
 
 ### Required Componets
+
 - 12V to 5V converter (for lights)
 - bunch of other power stuff
+
+## Form factor
+
+Where should this mount on the robot (near systemcore, near lights, etc.)
