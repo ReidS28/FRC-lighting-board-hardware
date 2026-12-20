@@ -85,6 +85,8 @@ Where should this mount on the robot (near systemcore, near lights, etc.)
 - 12v in from robot -> 5v buck converter
     - Seeed Studio XIAO RP2040 (Converts to 3v for logic)
     - 5v to lights
+- 5v protection for XIAO
+    - [TPS22917DBVR](https://www.digikey.com/en/products/detail/texas-instruments/TPS22917DBVR/8539916)
 - 3.3v data from RP2040 -> 5v data for lights
     - [SN74AHCT125DR](https://www.digikey.com/en/products/detail/texas-instruments/SN74AHCT125DR/376412)
 
