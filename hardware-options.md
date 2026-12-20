@@ -23,12 +23,18 @@
 | **RP2040**       | Programmable I/O (PIO) <br> Needs high-speed level shifter | ~$1.00  |
 | Teensy 4.0 / 4.1 | Good for large numbers of LEDs                             | ~$20.00 |
 
+***Use [Seeed Studio XIAO RP2040](https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/102010428/14672129) to simplify**
+
+### Buck Converter
+[TI LM76005RNPR](https://www.digikey.com/en/products/detail/texas-instruments/LM76005RNPR/13174053) ???
+
 ### Connectors
 
 - Power in
     - 12V from robot
+    - [Screw Connector](https://www.digikey.com/en/products/detail/sparkfun-electronics/08432/17828245)
 - Conection to lights
-    - deicde on lights first
+    - [3-pin JST-SM](https://www.digikey.com/en/products/detail/sparkfun-electronics/14575/8543395?gclsrc=aw.ds&gad_source=4&gad_campaignid=20228387720&gclid=Cj0KCQiAlp7ZBhCRARIsANkTOwJkBs08lUw-Ae72aa1Mc5fR54jZlPv6iKlhvuZeQtlpUoV3WDh1c88aAmscEALw_wcB) (get one that can mount to the board)
 - Connection to [Systemcore](https://downloads.limelightvision.io/documents/systemcore_specifications_june15_2025_alpha.pdf) (Systemcore side)
     - **I2C**
         - 2 ports
@@ -74,3 +80,11 @@
 ## Form factor
 
 Where should this mount on the robot (near systemcore, near lights, etc.)
+
+## Power Layout
+- 12v in from robot -> 5v buck converter
+    - Seeed Studio XIAO RP2040 (Converts to 3v for logic)
+    - 5v to lights
+- 3.3v data from RP2040 -> 5v data for lights
+    - [SN74AHCT125DR](https://www.digikey.com/en/products/detail/texas-instruments/SN74AHCT125DR/376412)
+
