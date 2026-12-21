@@ -90,3 +90,5 @@ Where should this mount on the robot (near systemcore, near lights, etc.)
 - 3.3v data from RP2040 -> 5v data for lights
     - ~~[SN74AHCT125DR](https://www.digikey.com/en/products/detail/texas-instruments/SN74AHCT125DR/376412)~~ (No Partial Power Down Protection)
     - [SN74LVC1T45DBVR](https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1T45DBVR/639459)
+- Reverse Polarity Protection
+    - Don't mess up
