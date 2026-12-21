@@ -23,10 +23,7 @@
 | **RP2040**       | Programmable I/O (PIO) <br> Needs high-speed level shifter | ~$1.00  |
 | Teensy 4.0 / 4.1 | Good for large numbers of LEDs                             | ~$20.00 |
 
-***Use [Seeed Studio XIAO RP2040](https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/102010428/14672129) to simplify**
-
-### Buck Converter
-[TI LM76005RNPR](https://www.digikey.com/en/products/detail/texas-instruments/LM76005RNPR/13174053) ???
+**\*Use [Seeed Studio XIAO RP2040](https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/102010428/14672129) to simplify**
 
 ### Connectors
 
@@ -82,11 +79,14 @@
 Where should this mount on the robot (near systemcore, near lights, etc.)
 
 ## Power Layout
+
 - 12v in from robot -> 5v buck converter
     - Seeed Studio XIAO RP2040 (Converts to 3v for logic)
     - 5v to lights
+- Buck Converter
+    - [TI LM76005RNPR](https://www.digikey.com/en/products/detail/texas-instruments/LM76005RNPR/13174053)
 - 5v protection for XIAO
     - Diode
 - 3.3v data from RP2040 -> 5v data for lights
-    - [SN74AHCT125DR](https://www.digikey.com/en/products/detail/texas-instruments/SN74AHCT125DR/376412)
-
+    - ~~[SN74AHCT125DR](https://www.digikey.com/en/products/detail/texas-instruments/SN74AHCT125DR/376412)~~ (No Partial Power Down Protection)
+    - [SN74LVC1T45DBVR](https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1T45DBVR/639459)
